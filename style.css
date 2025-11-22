@@ -1,0 +1,140 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+#todo-form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px 0 0 6px;
+  font-size: 1rem;
+  outline: none;
+  /* display: block; */
+}
+
+#todo-input:focus {
+  border-color: #6b8cff;
+}
+
+button {
+  background-color: #6b8cff;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 0 6px 6px 0;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #5570e0;
+}
+
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 10px;
+  background-color: #f9f9f9;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #333;
+}
+
+#todo-list li button {
+  background-color: #e74c3c;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+}
+
+#todo-list li button:hover {
+  background-color: #c0392b;
+}   
+
+
+
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .container {
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  #todo-form {
+    flex-direction: column;
+  }
+
+  #todo-input {
+    margin-bottom: 10px;
+    border-radius: 6px;
+    padding: 10px;
+  }
+
+  button {
+    border-radius: 6px;
+    padding: 10px;
+  }
+
+  #todo-list li {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+
+  #todo-list li button {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+}   
+
+
+/* @media (max-width: 600px) {
+  .container {
+    padding: 15px;
+    margin: 10px;
+  }
+  #todo-form {
+    flex-direction: column;
+  }
+  #todo-input {
+    margin-bottom: 10px;
+  }
+}    */
